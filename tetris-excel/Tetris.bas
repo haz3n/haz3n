@@ -1,4 +1,4 @@
-Attribute VB_Name = "Tetris"
+Attribute VB_Name = "modTetris"
 '===============================================================================
 '  TETRIS pour Excel (VBA) - fonctionne dans un classeur .xlsb / .xlsm
 '
